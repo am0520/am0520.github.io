@@ -25,6 +25,7 @@
     body { margin: 0; background: var(--bg); color: var(--ink); font-size: 16px; line-height: 1.6; }
     a { color: var(--accent); text-decoration: none; }
     a:hover { text-decoration: underline; text-underline-offset: .22em; }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
     a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; border-radius: 3px; }
     .shell { max-width: 1100px; margin-inline: auto; padding-inline: clamp(20px, 5vw, 64px); }
     header { border-bottom: 1px solid var(--line); }
@@ -79,7 +80,7 @@
   <header>
     <nav class="shell" aria-label="Main navigation">
       <a class="wordmark" href="#top"><span class="mark" aria-hidden="true">AM</span> Ahmed Mahmoud</a>
-      <div class="nav-links"><a href="#work">Work</a><a href="https://github.com/am0520">GitHub</a><a href="https://linkedin.com/in/amahmouddm">LinkedIn</a></div>
+      <div class="nav-links"><a href="#work">Work</a><a href="https://github.com/am0520" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a><a href="https://linkedin.com/in/amahmouddm" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a></div>
     </nav>
   </header>
   <main id="top" class="shell">
@@ -88,7 +89,7 @@
       <h1 id="intro">Hi, I’m Ahmed.</h1>
       <p class="lead">I build Android apps with Kotlin and Jetpack Compose, with a focus on maintainable architecture, thoughtful user experiences and practical testing.</p>
       <div class="meta"><span>MSc Computer Science</span><span>Based in the UK</span><span>Open to Android development roles</span></div>
-      <div class="actions"><a class="button primary" href="#work">Explore my work <span aria-hidden="true">↓</span></a><a class="button" href="https://linkedin.com/in/amahmouddm">Connect on LinkedIn <span aria-hidden="true">↗</span></a></div>
+      <div class="actions"><a class="button primary" href="#work">Explore my work <span aria-hidden="true">↓</span></a><a class="button" href="https://linkedin.com/in/amahmouddm" target="_blank" rel="noopener noreferrer">Connect on LinkedIn <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a></div>
     </section>
     <section id="work" aria-labelledby="work-title">
       <div class="section-heading"><h2 id="work-title">Featured project</h2><small>Android · 2026</small></div>
@@ -103,14 +104,14 @@
             <li>Unit, feature and visual regression tests, with automated checks in GitHub Actions.</li>
           </ul>
           <ul class="tags" aria-label="Technologies"><li>Kotlin</li><li>Compose</li><li>Hilt</li><li>Ktor</li><li>Robolectric</li><li>Roborazzi</li></ul>
-          <a class="button primary" href="https://github.com/am0520/scene-android">View project on GitHub <span aria-hidden="true">↗</span></a>
+          <a class="button primary" href="https://github.com/am0520/scene-android" target="_blank" rel="noopener noreferrer">View project on GitHub <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
         </div>
         <div class="gallery" aria-label="Scene app screenshots">
           <figure><img src="assets/discover.jpg" width="945" height="2048" alt="Scene dark theme showing Trending This Week and Now Playing movies"><figcaption>Discover</figcaption></figure>
           <figure><img src="assets/discover-scrolled.jpg" width="945" height="2048" alt="Scene scrolled to Now Playing and Top Rated movies"><figcaption>Category browsing</figcaption></figure>
         </div>
       </article>
-      <p class="attribution">Movie data and images in Scene are provided by <a href="https://www.themoviedb.org/">TMDB</a>. This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
+      <p class="attribution">Movie data and images in Scene are provided by <a href="https://www.themoviedb.org/" target="_blank" rel="noopener noreferrer">TMDB <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>. This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
     </section>
     <section class="focus-section" aria-labelledby="focus-title">
       <h2 id="focus-title">My current focus</h2>
@@ -121,6 +122,6 @@
       </div>
     </section>
   </main>
-  <footer><div class="shell"><p>Ahmed Mahmoud · Android developer</p><div class="nav-links"><a href="https://github.com/am0520">GitHub</a><a href="https://linkedin.com/in/amahmouddm">LinkedIn</a></div></div></footer>
+  <footer><div class="shell"><p>Ahmed Mahmoud · Android developer</p><div class="nav-links"><a href="https://github.com/am0520" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a><a href="https://linkedin.com/in/amahmouddm" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a></div></div></footer>
 </body>
 </html>
